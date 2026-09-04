@@ -1,5 +1,5 @@
 ### Greetings 🙋🏻🖖
 
-I am a Postdoctoral Research Fellow in the Department of Mathematics & Statistics at the [University of Calgary](https://ucalgary.ca/). Specializing in spatial and spatio-temporal modeling within the Bayesian framework, I have concentrated my recent efforts on random partition models. Currently, my research focuses on infectious disease modeling. Additionally, I am also deeply interested in statistical modeling and methods in public health in general, as well as advanced computational methods.
+I am a Postdoctoral Research Fellow in the Computer, Electrical, and Mathematical Sciences and Engineering Division at the [King Abdullah University Of Science And Technology](https://www.kaust.edu.sa/). Specializing in spatial and spatio-temporal modeling within the Bayesian framework, I have concentrated my recent efforts on random partition models and infectious disease modeling. Currently, my research focuses on the development of innovative statistical methods and computational tools for geospatial data analysis and health surveillance.
 
 More about me: [jlpavani.github.io](https://jlpavani.github.io/)
